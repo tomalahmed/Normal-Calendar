@@ -1,0 +1,30 @@
+.calendar{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    row-gap: 20px;
+    column-gap: 10px;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    grid-template-rows: 30px repeat(5, 40px);
+}
+
+.date{
+    padding: 10px;
+    background-color: skyblue;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.day{
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    background-color: lightgray;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
